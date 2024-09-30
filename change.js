@@ -1,10 +1,9 @@
- function get(key, value){
-    return sourceObject[key] = value
-}
+
+ function get(key){
+    return sourceObject[key]
+ }
 
 function set(key, value){
     sourceObject.key = value
     return sourceObject.key
 }
-
-console.log(get('num', 55))
