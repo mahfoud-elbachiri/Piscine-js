@@ -9,8 +9,8 @@ function dogYears(Planet, YearsInSecond ){
         uranus : 84.016846,
         neptune : 164.79132,
     }
-    const OneEarthYearInSec = 31557600
-    var YearInEarth = (YearsInSecond / OneEarthYearInSec) * 7
+    const OneEarthYearInSec = 31557600 / 7
+    var YearInEarth = (YearsInSecond / OneEarthYearInSec) 
     
-    return Math.round(( YearInEarth * Planets[Planet])*100)/100
+    return Math.round(( YearInEarth / Planets[Planet])*100)/100 
 }
