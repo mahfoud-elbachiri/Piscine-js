@@ -12,8 +12,3 @@ const person = {
   
 person.country = 'FR'
 person.age += 1
-
-/* Getters and setters allow you to control
-how your object properties are accessed and modified.
-
-can be used to validate data before it is set to an object. */
