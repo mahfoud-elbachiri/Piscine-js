@@ -18,7 +18,7 @@ function whisper(str){
 }
 
 function capitalize(str){
-
+    str = str.toUpperCase()
    
     return str.charAt(0).toUpperCase() + str.slice(1)
 }
