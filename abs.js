@@ -1,22 +1,11 @@
 function isPositive(Num){
 
-    if (Num >= 0){
-
-        
-        return true
-        }
-    
-    
-
-    return false
+    return Num > 0
 }
+
 
 function abs(Num){
-    if (Num == 0){
-        return 0
-    }else if (Num > 0){
-        return Num
-    }else{
-        return Num *= -1
-    }
+  Math.abs(Num)
 }
+
+console.log(isPositive(1))
