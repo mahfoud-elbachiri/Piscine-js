@@ -1,3 +1,6 @@
-function circular(circular){
-    circular = circular()
+function circular(circular) {
+    circular(circular)
 }
+
+circular.circular = circular
+    
