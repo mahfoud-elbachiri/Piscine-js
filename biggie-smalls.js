@@ -1,2 +1,2 @@
 var smalls = Number.MIN_VALUE
-var biggie = Number.MAX_SAFE_INTEGER
+var biggie = 1.7976931348623157e307
