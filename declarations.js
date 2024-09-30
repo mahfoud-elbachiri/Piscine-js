@@ -10,7 +10,9 @@ const nested = {
         str:'', num:0, bool:true
     }
 };
-Object.freeze(nested, nested.arr, nested.obj)
+Object.freeze(nested)
+Object.freeze(nested.arr)
+Object.freeze(nested.obj)
 /* arrays are special kind of objects (variables contain many values) */
 /* Car = Object, Car.Red = Object.Properties, Car.Start = Object.Method  */
 console.log(Object.isFrozen(nested))
