@@ -1,4 +1,4 @@
-let str = ""
-let num  = 0
-let bool = false  
-let undef
+const str = ""
+const num  = 0
+const bool = false  
+const undef = undefined
