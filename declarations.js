@@ -7,7 +7,7 @@ const nested = {
     ],
 
     obj: {
-        str:'', num:0, bool:true, undef:undefined
+        str:'', num:0, bool:true
     }
 };
 
