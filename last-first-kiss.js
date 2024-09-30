@@ -10,5 +10,5 @@ function last(s = []){
 
 function kiss(s = []){
 
-    return [s[0], s[s.length -1]]
+    return [s[s.length -1], s[0]]
 }
