@@ -19,12 +19,7 @@ function whisper(str){
 
 function capitalize(str){
 
-   str = str.charAt(0).toUpperCase()
-    return str 
+   
+    return str.charAt(0).toUpperCase() + str.slice(1)
 }
 
-console.log(words("salam cv hani"))
-console.log(sentence(['salam', 'hani', 'cv']))
-console.log(yell('salam'))
-console.log(whisper('SALAM'))
-console.log(capitalize('salam'))
