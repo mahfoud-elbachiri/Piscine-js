@@ -5,5 +5,5 @@ function isPositive(Num){
 
 
 function abs(Num){
-  return Num > 0 ? Num : -Num
+  return Num >= 0 ? Num : -Num
 }
