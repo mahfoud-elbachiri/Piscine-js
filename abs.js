@@ -5,7 +5,5 @@ function isPositive(Num){
 
 
 function abs(Num){
-  Math.abs(Num)
+  return Num > 0 ? Num : -Num
 }
-
-console.log(isPositive(1))
