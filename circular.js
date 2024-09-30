@@ -1,5 +1,3 @@
-var circular = {
-    circular : circular
+function circular(circular){
+    circular = circular()
 }
-
-console.log(circular.circular)
