@@ -20,7 +20,10 @@ const setToStr = s => {return  Array.from(s).join('')}
 const strToArr = s => {return  [...s]}
 const strToSet = s => {return  new Set(s)}
 const mapToObj = s => {return Object.fromEntries(s)}
-const objToArr = s => {return Object.entries(s)}
+
+const objToArr = s => {return Object.keys(s).map((key) => [ s[key]]);}
+
+
 const objToMap = s => {return  new Map(Object.entries(s))}
 const arrToObj = s => {return  Object.assign({} , s)}
 const strToObj = s => {
@@ -32,3 +35,5 @@ function superTypeOf(x){
     return typeof x
 } 
 
+
+// console.log(objToArr(obj))
