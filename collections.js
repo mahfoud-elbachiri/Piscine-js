@@ -46,6 +46,10 @@ function superTypeOf(x){
      if (x instanceof Array) {
         return "Array"
     }
+    if (typeof x == "null" ) {
+        return "null"
+    }
+    
     if (x instanceof Object) {
         return "Object"
     }
@@ -56,9 +60,6 @@ function superTypeOf(x){
         return "Number"
     }
 
-    if (typeof x == "null" ) {
-        return "null"
-    }
     
     return typeof x
     
