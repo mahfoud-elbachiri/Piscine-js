@@ -26,9 +26,10 @@ const objToArr = s => {return Object.values(s);}
 
 const objToMap = s => {return  new Map(Object.entries(s))}
 const arrToObj = s => {return  Object.assign({} , s)}
+
 const strToObj = s => {
-     s = JSON.stringify(s)  
-    return JSON.parse(s)
+     s = strToArr(s)  
+    return arrToObj(s)
 }
 
 function superTypeOf(x){
