@@ -72,7 +72,7 @@ is.fun = function(x){
 }
 
 is.truthy = function(x){
-    if (typeof x == true && Array.truthy(x) && x != null) {
+    if (Boolean(x)) {
 
         return true;
     }
@@ -80,9 +80,9 @@ is.truthy = function(x){
 }
 
 is.falsy = function(x){
-    if (typeof x == false && Array.falsy(x) && x == null && x == 0 && is.undef(x)) {
+    if (!Boolean(x)) {
 
-        return x;
+        return true;
     }
     return false
 }
