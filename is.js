@@ -13,7 +13,7 @@ is.nan = function(x){
     }
         return false
 }
-ypeof
+
 is.str = function(x){
     if (typeof x === "string") {
 
