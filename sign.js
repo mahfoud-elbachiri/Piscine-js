@@ -5,4 +5,9 @@ function sign(x) {
     return 0;
   }
 
-console.log(sign(10))
+
+function sameSign(x, y) {
+    if (sign(x) == sign(y)) return true;
+    
+    return false;
+  }
