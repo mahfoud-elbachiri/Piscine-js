@@ -8,7 +8,7 @@ is.num = function(x){
 
 is.nan = function(x){
     
-    if (isNaN(x) || x.length == 0) {
+    if (!is.num(x) || x.length == 0) {
         return true;
     }
         return false
