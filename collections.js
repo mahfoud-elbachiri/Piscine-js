@@ -55,6 +55,10 @@ function superTypeOf(x){
     if (typeof x == "number" ) {
         return "Number"
     }
+
+    if (typeof x == "null" ) {
+        return "null"
+    }
     
     return typeof x
     
