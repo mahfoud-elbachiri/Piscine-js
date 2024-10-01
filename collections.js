@@ -35,22 +35,28 @@ const strToObj = s => {
 function superTypeOf(x){
     if (x instanceof Map){
         return "Map"
-    }else if (x instanceof Function) {
+    }
+    
+    if (x instanceof Function) {
         return "Function"
-    }else if (x instanceof Set) {
+    }
+    if (x instanceof Set) {
         return "Set"
-    }else if (x instanceof Array) {
+    }
+     if (x instanceof Array) {
         return "Array"
-    }else if (x instanceof Object) {
+    }
+    if (x instanceof Object) {
         return "Object"
-    }else if (x instanceof Number) {
-        return "Number"
-    }else if (x instanceof String) {
+    }
+    if  (typeof x == "string" ) {
         return "String"
     }
-
+    if (typeof x == "number" ) {
+        return "Number"
+    }
+    
     return typeof x
+    
+
 } 
-
-
- console.log(superTypeOf(superTypeOf)  )
