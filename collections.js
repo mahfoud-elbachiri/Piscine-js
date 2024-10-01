@@ -13,7 +13,8 @@ map.set(3, 'c')
 map.set(4, 'd')
 
 const arrToSet = s => {return new Set(s)}
-const arrToStr = s => {return  s.toString(s)}
+const arrToStr = s => {return  s.join('')}
+
 const setToArr = s => {return  Array.from(s)}
 const setToStr = s => {return  Array.from(s).join('')}
 const strToArr = s => {return  [...s]}
@@ -24,10 +25,10 @@ const objToMap = s => {return  new Map(Object.entries(s))}
 const arrToObj = s => {return  Object.assign({} , s)}
 const strToObj = s => {
      s = JSON.stringify(s)  
-    return JSON.parse(s)}
+    return JSON.parse(s)
+}
 
 function superTypeOf(x){
     return typeof x
 } 
-
 
