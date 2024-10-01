@@ -24,7 +24,6 @@ is.str = function(x){
 
 is.bool = function(x){
     if (typeof x === "boolean") {
-
         return true;
     }
     return false
@@ -47,7 +46,7 @@ is.def = function(x){
 }
 
 is.arr = function(x){
-    if (typeof x === "object") {
+    if (Array.isArray(x)) {
 
         return true;
     }
@@ -86,3 +85,5 @@ is.falsy = function(x){
     }
     return false
 }
+
+console.log(is.arr([]))
