@@ -46,7 +46,7 @@ is.def = function(x){
     return false
 }
 
-is.arr = function(x){ypeof
+is.arr = function(x){
     if (Array.isArray(x)) {
 
         return true;
