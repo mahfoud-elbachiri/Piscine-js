@@ -1,4 +1,4 @@
-const is = {}
+// const is = {}
 is.num = function(x){
     if (typeof x === "number") {
         return true;
