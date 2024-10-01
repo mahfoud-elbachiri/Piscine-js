@@ -79,7 +79,7 @@ is.truthy = function(x){
 }
 
 is.falsy = function(x){
-    if (typeof x == false) {
+    if (typeof x != true) {
 
         return true;
     }
