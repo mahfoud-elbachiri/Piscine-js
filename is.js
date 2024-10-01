@@ -13,7 +13,7 @@ is.nan = function(x){
     }
         return false
 }
-
+ypeof
 is.str = function(x){
     if (typeof x === "string") {
 
@@ -54,11 +54,11 @@ is.arr = function(x){
 }
 
 is.obj = function(x){
-    if ( Object.isArray(x) || x != null) {
+    if (typeof x === "object" && !Array.isArray(x) && x != null) {
 
-        return false;
+        return true;
     }
-    return true
+    return false
 }
 
 
