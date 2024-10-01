@@ -7,7 +7,8 @@ is.num = function(x){
 }
 
 is.nan = function(x){
-    if (isNaN(x)) {
+    
+    if (isNaN(x) || x.length == 0) {
         return true;
     }
         return false
@@ -85,5 +86,3 @@ is.falsy = function(x){
     }
     return false
 }
-
-console.log(is.nan(65))
