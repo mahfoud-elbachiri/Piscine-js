@@ -21,7 +21,7 @@ const strToArr = s => {return  [...s]}
 const strToSet = s => {return  new Set(s)}
 const mapToObj = s => {return Object.fromEntries(s)}
 
-const objToArr = s => {return Object.keys(s).map((key) => [ s[key]]);}
+const objToArr = s => {return Object.values(s);}
 
 
 const objToMap = s => {return  new Map(Object.entries(s))}
@@ -32,8 +32,24 @@ const strToObj = s => {
 }
 
 function superTypeOf(x){
+    if (x instanceof Map){
+        return "Map"
+    }else if (x instanceof Function) {
+        return "Function"
+    }else if (x instanceof Set) {
+        return "Set"
+    }else if (x instanceof Array) {
+        return "Array"
+    }else if (x instanceof Object) {
+        return "Object"
+    }else if (x instanceof Number) {
+        return "Number"
+    }else if (x instanceof String) {
+        return "String"
+    }
+
     return typeof x
 } 
 
 
-// console.log(objToArr(obj))
+ console.log(superTypeOf(superTypeOf)  )
