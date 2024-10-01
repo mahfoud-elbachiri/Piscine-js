@@ -1,4 +1,4 @@
-const is = {}
+// const is = {}
 is.num = function(x){
     if (typeof x === "number") {
         return true;
@@ -54,11 +54,11 @@ is.arr = function(x){
 }
 
 is.obj = function(x){
-    if (typeof x === "object" || x === null) {
+    if ( Object.isArray(x) || x != null) {
 
-        return true;
+        return false;
     }
-    return false
+    return true
 }
 
 
