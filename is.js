@@ -1,4 +1,4 @@
-// const is = {}
+const is = {}
 is.num = function(x){
     if (typeof x === "number") {
         return true;
@@ -8,7 +8,7 @@ is.num = function(x){
 
 is.nan = function(x){
     
-    if (!is.num(x) || x.length == 0) {
+    if (Number.isNaN(x)) {
         return true;
     }
         return false
