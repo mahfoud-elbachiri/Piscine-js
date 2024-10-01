@@ -39,7 +39,7 @@ is.undef = function(x){
 }  
 
 is.def = function(x){
-    if (typeof x === "defined"){
+    if (typeof x != "undefined"){
 
         return true;
     }
