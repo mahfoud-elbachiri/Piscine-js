@@ -7,7 +7,7 @@ is.num = function(x){
 }
 
 is.nan = function(x){
-    if (!is.num(x)) {
+    if (typeof x === "NaN")  {
         return true;
     }
         return false
