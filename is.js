@@ -80,7 +80,7 @@ is.truthy = function(x){
 }
 
 is.falsy = function(x){
-    if (typeof x == false && Array.falsy(x) && x == null) {
+    if (typeof x == false && Array.falsy(x) && x == null && x == 0 && is.undef(x)) {
 
         return true;
     }
