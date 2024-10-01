@@ -1,4 +1,5 @@
 // const is = {}
+
 is.num = function(x){
     if (typeof x === "number") {
         return true;
@@ -45,7 +46,7 @@ is.def = function(x){
     return false
 }
 
-is.arr = function(x){
+is.arr = function(x){ypeof
     if (Array.isArray(x)) {
 
         return true;
@@ -79,7 +80,7 @@ is.truthy = function(x){
 }
 
 is.falsy = function(x){
-    if (typeof x != true) {
+    if (typeof x == false || Array.falsy(x) || x == null) {
 
         return true;
     }
