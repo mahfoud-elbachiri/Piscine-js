@@ -31,8 +31,10 @@ function divide(a , b){
     }
     let x = 0
     let c = 0
+
     let Bbool = false
     let Abool = false
+    
     if (a < 0){
         a = -a
         Abool = true
@@ -66,17 +68,7 @@ function divide(a , b){
         }
 
     }else{
-        while (x < b){
-            x += a
-            c++
-
-        }
-        if (multiply(c,a) == b){
-
-            return c
-        }else{
-            return c -1 
-        }
+        return 0
     }
 
 }
@@ -90,4 +82,4 @@ function modulo(a , b){
 
 }
 
-// console.log(multiply(34, 78))
+//console.log( modulo(-123, -22))
