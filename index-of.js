@@ -13,9 +13,13 @@ if (o > 0){
 }
 
 
-function lastIndexOf(arr, v){
-     
-    for (let x = arr.length; x >= 0; x--){
+function lastIndexOf(arr, v, o){
+    let x = arr.length
+    if (o > 0){
+         x = o
+    }
+
+    for (x ; x >= 0; x--){
      if (arr[x] == v )
          return x
      }
@@ -33,3 +37,5 @@ function lastIndexOf(arr, v){
  
      return false
  }
+
+ console.log(lastIndexOf([5, 0, 0, 5], 5, 2))
