@@ -60,6 +60,9 @@ function ceil(v) {
     let sign = 1
     let count = 0
     let check = false
+    if (v == 0){
+        return 0
+    }
     if (v < 0) {
         sign = -1
         v *= sign
@@ -76,3 +79,9 @@ function ceil(v) {
     return count * sign
 
 } 
+/* 
+const nums = [3.7, -3.7, 3.1, -3.1, 0]
+console.log(nums.map(round))
+console.log(nums.map(floor))
+console.log(nums.map(trunc))
+console.log(nums.map(ceil)) */
