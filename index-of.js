@@ -1,9 +1,5 @@
-function indexOf(arr, v, o){
-   let x
-    if (o > 0){
-        x = o
-   }
-    
+function indexOf(arr, v){
+
    for (x = 0; x < arr.length; x++){
     if (arr[x] == v )
         return x
@@ -26,7 +22,7 @@ function lastIndexOf(arr, v){
  function includes(arr, v){
    
      
-    for (x = 0; x < arr.length; x++){
+    for (let x = 0; x < arr.length; x++){
      if (arr[x] == v )
          return true
      }
