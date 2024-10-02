@@ -1,7 +1,7 @@
 function indexOf(arr, v, o){
     let x = 0
 if (o > 0){
-    let x = o
+     x = o
 }
 
    for ( x ; x < arr.length; x++){
@@ -33,5 +33,3 @@ function lastIndexOf(arr, v){
  
      return false
  }
-
- console.log(indexOf([5, 0, 0, 5], 5))
