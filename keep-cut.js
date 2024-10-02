@@ -25,13 +25,19 @@ function cutFirstLast(str){
 }
 
 function keepFirst(str){
-   
-      return  str[0] + str[1] 
+    if (str.length > 1){
+
+        return  str[0] + str[1] 
+    } 
+    return  str[0]
 }
 
   function keepLast(str){
-   
-    return  str[str.length-2] + str[str.length-1]
+    if (str.length > 1){
+
+        return  str[str.length-2] + str[str.length-1]
+    } 
+    return  str[0]
 
 }
 
@@ -42,3 +48,5 @@ function keepFirstLast(str){
       return keepLast(res)
   
 }
+
+console.log(keepFirst('a'))
