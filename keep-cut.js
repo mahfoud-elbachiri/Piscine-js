@@ -28,16 +28,19 @@ function keepFirst(str){
     if (str.length > 1){
 
         return  str[0] + str[1] 
-    } 
-    return  str[0]
+    } else{
+        return  str[0]
+    }
 }
 
   function keepLast(str){
     if (str.length > 1){
 
         return  str[str.length-2] + str[str.length-1]
-    } 
-    return  str[0]
+    }else{
+
+        return  str[0]
+    }
 
 }
 
@@ -45,8 +48,8 @@ function keepFirstLast(str){
     let res
     res = keepFirst(str)
   
-      return keepLast(res)
+      return res += keepLast(str)
   
 }
 
-console.log(keepFirst('a'))
+/* console.log(keepFirstLast('abcdef')) */
