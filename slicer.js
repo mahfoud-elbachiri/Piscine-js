@@ -12,7 +12,11 @@ function slice(arr, s, e){
         
     if (e > 0){
         E = e
+    }else if (e < 0){
+        E = arr.length + e
     }
+
+
     if (e > arr.length){
         E = arr.length
     }
@@ -35,4 +39,4 @@ if (typeof arr == 'string'){
     return arr
 }
 
-console.log(slice('abcdef', -2))
+console.log(slice('abcdef', 0, -2))
