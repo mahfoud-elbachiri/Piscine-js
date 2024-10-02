@@ -46,16 +46,17 @@ function keepFirst(str){
 
 function keepFirstLast(str){
     let res
-    if (str.length >2){
+    if (str.length >3){
 
         res = keepFirst(str)
         return res += keepLast(str)
-    }else if (str.length == 2){
+    }else if ((str.length == 2)|| (str.length == 3)){
         return str
-    }
+    } 
+      
     return str[0]
   
   
 }
 
-// console.log(keepFirstLast('af'))
+ console.log(keepFirstLast('afd'))
