@@ -1,6 +1,6 @@
 function indexOf(arr, v){
 
-   for (x = 0; x < arr.length; x++){
+   for (let x = 0; x < arr.length; x++){
     if (arr[x] == v )
         return x
     }
@@ -29,5 +29,3 @@ function lastIndexOf(arr, v){
  
      return false
  }
-let arr = [10, 2, 3, 4, 5, 4, 3, 11]
-console.log(includes(arr, 15))
