@@ -1,11 +1,14 @@
 function slice(arr, s, e){
     let i = 0
     var hold = ''
+    let E = arr.length
+   
     if (s > 0){
         i = s
+    }else if (s < 0){
+       i = arr.length + s 
     }
         
-    let E = arr.length
         
     if (e > 0){
         E = e
@@ -32,4 +35,4 @@ if (typeof arr == 'string'){
     return arr
 }
 
-console.log(slice([1, 2, 3, 4, 5, 6], 2, 7))
+console.log(slice('abcdef', -2))
