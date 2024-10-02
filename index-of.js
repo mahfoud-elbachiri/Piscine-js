@@ -1,6 +1,10 @@
-function indexOf(arr, v){
+function indexOf(arr, v, o){
+    let x = 0
+if (o > 0){
+    let x = o
+}
 
-   for (let x = 0; x < arr.length; x++){
+   for ( x ; x < arr.length; x++){
     if (arr[x] == v )
         return x
     }
@@ -29,3 +33,5 @@ function lastIndexOf(arr, v){
  
      return false
  }
+
+ console.log(indexOf([5, 0, 0, 5], 5))
