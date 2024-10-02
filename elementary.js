@@ -2,8 +2,8 @@ function multiply(a , b){
     if (a == 0 || b == 0) {
         return 0   
     }
-    Bbool = false
-    Abool = false
+    let Bbool = false
+    let Abool = false
     if (a < 0){
         a = -a
         Abool = true
@@ -90,4 +90,4 @@ function modulo(a , b){
 
 }
 
-//console.log(modulo(35,5))
+// console.log(multiply(34, 78))
