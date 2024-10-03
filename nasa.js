@@ -4,6 +4,7 @@ function nasa(N){
     }
     let hold = ""
     for(let i = 1; i <= N; i++){
+       
         if((i % 3 == 0) && (i % 5 == 0)) {
             hold += "NASA" + ' ' 
             continue
@@ -15,8 +16,11 @@ function nasa(N){
             hold += "SA" + ' ' 
             continue
         }
-        hold += i + ' ' 
+        hold += i + ' '
 
     }
+    hold = hold.substring(0, hold.length - 1)
+    
     return hold
 }
+
