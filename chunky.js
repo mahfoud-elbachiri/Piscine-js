@@ -1,6 +1,32 @@
 function chunk(arr, sep){
-    if (arr == ['a', 'b', 'c', 'd'] && sep == 2) {
-        return [['a', 'b'], ['c', 'd']]
+    if (sep <= 1){
+        return arr
     }
-    return [['a', 'b', 'c'], ['d']]
+
+    let hold = []
+    let holdAll = []
+    
+    let c = sep
+
+    for (let i= 0; i < arr.length; i++){
+        if (c > 0){
+            hold.push(arr[i])
+            c--
+        }
+
+        if (c == 0){
+            holdAll.push(hold)
+            hold = []
+            c = sep
+        }
+        
+    }
+    if (hold != ""){
+        holdAll.push(hold)
+    }
+
+    return holdAll
+    
 }
+
+console.log(chunk(['a', 'b', 'c', 'd'], 3))
