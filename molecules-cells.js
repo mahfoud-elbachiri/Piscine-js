@@ -11,7 +11,7 @@ function DNA(str){
             hold += "G"
         }
         if (str[i] == "U"){
-            hold += "T"
+            hold += "A"
         }
         if (str[i] == "A"){
             hold += "T"
@@ -43,4 +43,4 @@ function RNA(str){
     
 }
 
-console.info(RNA('TAGC'))
+console.info(RNA(DNA('AUCG')))
