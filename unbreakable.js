@@ -2,7 +2,10 @@ function split(str, sep) {
     var hold = [];
 
     if (sep.length == 0){
-        hold.push(str)
+        for (var i = 0; i < str.length; i++){
+
+            hold.push(str.charAt(i))
+        }
         return hold
     }
     if (str.length == 0){
@@ -41,3 +44,5 @@ function join(arr, sep){
     return hold
 
 }
+
+// console.log(split('Riad', ''))
