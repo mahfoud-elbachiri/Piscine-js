@@ -3,7 +3,7 @@ function nasa(N){
         N = -N
     }
     let hold = ""
-    for(i = 1; i <= N; i++){
+    for(let i = 1; i <= N; i++){
         if((i % 3 == 0) && (i % 5 == 0)) {
             hold += "NASA" + ' ' 
             continue
