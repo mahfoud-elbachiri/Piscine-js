@@ -5,6 +5,9 @@ function sameAmount(str, r1, r2) {
     let s = str.match(re1)
     let f = str.match(re2)
     
+    if (s == null || f == null){
+        return false
+    }
     if (s.length == f.length){
         return true
     }
@@ -12,3 +15,7 @@ function sameAmount(str, r1, r2) {
     return false
 
 }
+/* const data = `qqqqqqq q qqqqqqqfsqqqqq q qq  qw w wq wqw  wqw
+ ijnjjnfapsdbjnkfsdiqw klfsdjn fs fsdnjnkfsdjnk sfdjn fsp fd`
+
+console.log(!sameAmount(data, /h/, /w/)) */
