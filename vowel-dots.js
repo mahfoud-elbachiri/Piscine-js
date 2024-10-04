@@ -1,4 +1,4 @@
-var vowels = /([aeiou])/g
+var vowels = /([AEIOUaeiou])/g
 function vowelDots(str){
    
     
