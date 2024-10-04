@@ -3,6 +3,3 @@ function letterSpaceNumber(str){
     const found = str.match(regex)
     return found
 }
-/* 
-console.log(letterSpaceNumber('example 1, example 20'))
- */
