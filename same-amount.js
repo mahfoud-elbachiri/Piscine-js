@@ -1,5 +1,5 @@
 function sameAmount(str, r1, r2) {
-    var re1 = new RegExp(r1.source, r2.flags + "g");
+    var re1 = new RegExp(r1.source, r1.flags + "g");
     var re2 = new RegExp(r2.source, r2.flags + "g");
     let s = str.match(re1)
     let f = str.match(re2)
