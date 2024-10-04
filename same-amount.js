@@ -5,7 +5,7 @@ function sameAmount(str, r1, r2) {
     let s = str.match(re1)
     let f = str.match(re2)
     
-    if (s == true && f == true){
+    if (s != null && f  != null){
         return true
     }
 
