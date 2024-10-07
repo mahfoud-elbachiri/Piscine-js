@@ -1,9 +1,9 @@
 function isValid(date) {
-    if (date instanceof Date && !isNaN(date)) {
+    if ( date == '') {
 
-        return true
+        return false
     }
-    return false
+    return !isNaN(date)
 }
 
 
