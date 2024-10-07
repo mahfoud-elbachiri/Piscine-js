@@ -1,5 +1,5 @@
 function isValid(date) {
-    if ( date == '') {
+    if ( date === '') {
 
         return false
     }
@@ -20,10 +20,10 @@ function isAfter(date1, date2) {
 
 
 function isBefore(date1, date2) {
-    if (isValid(date1) && isValid(date2) && (date1 > date2)) {
-        return false
+    if (isValid(date1) && isValid(date2) && (date1 < date2)) {
+        return true
     }
-    return true
+    return false
 }
 
 function isFuture(date1) {
@@ -39,3 +39,6 @@ function isPast(date1) {
     }
     return true
 }
+
+
+console.log(isBefore(new Date('')));
