@@ -22,6 +22,5 @@ function timeTravel(obj) {
     newDate.setHours(obj.hour)
     newDate.setMinutes(obj.minute)
     newDate.setSeconds(obj.second)
-    return newDate.toUTCString()
+    return newDate
 }
-
