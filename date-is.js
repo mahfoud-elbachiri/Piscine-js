@@ -34,10 +34,10 @@ function isFuture(date1) {
 }
 
 function isPast(date1) {
-    if (isValid(date1) && (Date.now() < date1)) {
-        return false
+    if (isValid(date1) && (Date.now() > date1)) {
+        return true
     }
-    return true
+    return false
 }
 
 
