@@ -1,5 +1,5 @@
 function isValid(date) {
-    if (date instanceof Date && !isNaN(date)) {
+    if (date instanceof Date || !isNaN(date)) {
 
         return true
     }
@@ -39,3 +39,5 @@ function isPast(date1) {
     }
     return true
 }
+
+console.log( isValid(Date.now()));
