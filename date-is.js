@@ -27,10 +27,10 @@ function isBefore(date1, date2) {
 }
 
 function isFuture(date1) {
-    if (isValid(date1) && (Date.now() > date1)) {
-        return false
+    if (isValid(date1) && (Date.now() < date1)) {
+        return true
     }
-    return true
+    return false
 }
 
 function isPast(date1) {
