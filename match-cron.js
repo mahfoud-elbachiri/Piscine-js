@@ -16,7 +16,6 @@ function matchCron(cron, date) {
 
     if (x[1] == '*') {
         x[1] = hour
-        console.log('weeeeeeee')
     }
 
     if (x[2] == '*') {
@@ -40,3 +39,5 @@ function matchCron(cron, date) {
 
 }
 
+
+console.log( matchCron('* * * 2 *', new Date('2021-02-01 00:00:00')));
