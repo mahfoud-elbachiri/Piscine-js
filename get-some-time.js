@@ -1,40 +1,24 @@
-function firstDayWeek(week, year) {
 
+const firstDayWeek = (week, year) => {
 
-    let AllDays = (week - 1) * 7
-    let t = new Date(Number(year), 0, 1)
-    if (week == 1 && year === '1000') {
-        let day = t.getDate().toString()
-        t.setMonth(t.getMonth() + 1)
-        let month = t.getMonth()
-        month = t.getMonth().toString()
-        return day.padStart(2, '0') + '-' + month.padStart(2, '0') + '-' + year
+    const Fdate = new Date(year, 0, 1);
+
+    if (week === 1) {
+        return format(Fdate.getDate(), Fdate.getMonth() + 1, Fdate.getFullYear());
     }
-    t.setHours(24 * AllDays)
-    let dday = t.getDay()
+    const AllDays = (week - 1) * 7;
+    const firstDay = new Date(Fdate.setHours(24 * AllDays));
+    
+    let wD = firstDay.getDay();
+    wD = wD === 0 ? 6 : wD - 1;
 
-    let weekDay = t.getDay();
-
-
-    weekDay = weekDay === 0 ? 6 : weekDay - 1;
-
-    if (weekDay !== 1) {
-        t.setHours(-24 * weekDay)
+    if (wD !== 1) {
+        firstDay.setHours(-24 * wD)
     }
-
-    let day = t.getDate().toString()
-    t.setMonth(t.getMonth() + 1)
-    let month = t.getMonth()
-    month = t.getMonth().toString()
-    return day.padStart(2, '0') + '-' + month.padStart(2, '0') + '-' + year
-
-
+    
+    const day = firstDay.getDate();
+    const month = firstDay.getMonth() + 1;
+    return format(day, month, year);
 }
 
-
-
-
-// firstDayWeek(43, '1983')
-console.log(firstDayWeek(1, '1000'));
-
-
+const format = (day, month, year) => `${day.toString().padStart(2, '0')}-${month.toString().padStart(2, '0')}-${year}`;
