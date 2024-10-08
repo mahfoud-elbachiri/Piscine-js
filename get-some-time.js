@@ -24,7 +24,7 @@ function firstDayWeek(week, year) {
 
     let day = t.getDate().toString()
     t.setMonth(t.getMonth() + 1)
-     month = t.getMonth()
+    let month = t.getMonth()
     month = t.getMonth().toString()
     return day.padStart(2, '0') + '-' + month.padStart(2, '0') + '-' + year
 
