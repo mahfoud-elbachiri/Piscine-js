@@ -31,10 +31,11 @@ function isLeapYear(date) {
 function isLastDayOfMonth(date) {
     let x = new Date(date)
     x.setDate(x.getDate() + 31)
-    if (x.getMonth() == 0) {
-        return true
+    if (x.getMonth() != 0) {
+        return false
     }
-    return false
+    return true
 }
 
 
+console.log(isLastDayOfMonth(new Date('2020-02-29')));
