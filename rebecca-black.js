@@ -30,11 +30,11 @@ function isLeapYear(date) {
 
 function isLastDayOfMonth(date) {
     let x = new Date(date)
-    x.setDate(x.getDate() + 31)
-    if (x.getMonth() != 0) {
-        return false
-    }
-    return true
+    x.setFullYear(x.getFullYear(  x.getMonth(),  x.getDay()) +1  )
+    if (x.getDay() == 1){
+        return true
+    } 
+    return false
 }
 
 
