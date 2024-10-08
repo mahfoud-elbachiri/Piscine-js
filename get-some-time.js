@@ -18,12 +18,19 @@ function firstDayWeek(week, year) {
         t.setHours(-24*weekDay)
     }
 
-        return t.getDate().toString()+'-'+t.getMonth().toString()+'-'+t.getFullYear().toString()  
-
+    let day = t.getDate().toString()
+    t.setMonth(t.getMonth() + 1)
+    let month = t.getMonth() 
+    month = t.getMonth().toString()  
+    return day.padStart(2, '0')+'-' + month.padStart(2, '0')+'-' + year 
     
 
 }
- // firstDayWeek(43, '1983')
-console.log(firstDayWeek(1, '1000')); 
+
+
+
+
+// firstDayWeek(43, '1983')
+console.log(firstDayWeek(2, '2017')); 
 
 
