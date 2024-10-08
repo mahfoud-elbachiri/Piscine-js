@@ -29,8 +29,7 @@ function matchCron(cron, date) {
     if (x[4] == '*') {
         x[4] = weekday
     }
-
-    if (x[0] != min || x[1] != hour || x[2] != monthDay || x[3] != month || x[4] != weekday) {
+    if (x[0] != min || x[1] != hour || x[2] != monthDay || x[3]-1 != month || x[4] != weekday) {
         return false
     }
 
@@ -39,5 +38,5 @@ function matchCron(cron, date) {
 
 }
 
-
-console.log( matchCron('* * * 2 *', new Date('2021-02-01 00:00:00')));
+/* 
+console.log( matchCron('* * * 2 *', new Date('2021-02-01 00:00:00'))); */
