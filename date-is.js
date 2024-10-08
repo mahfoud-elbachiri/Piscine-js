@@ -1,5 +1,5 @@
 function isValid(date) {
-    if ( date === '') {
+    if ( date == '') {
 
         return false
     }
