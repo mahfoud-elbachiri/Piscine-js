@@ -14,14 +14,6 @@ function isWeekend(date) {
 }
 
 
-function isLastDayOfMonth(date) {
-    let x = new Date(date)
-    x.setDate(x.getDate() + 1)
-    if (x.getMonth() == 0) {
-        return true
-    }
-    return false
-}
 
 
 function isLeapYear(date) {
@@ -34,4 +26,15 @@ function isLeapYear(date) {
 
     return false
 }
+
+
+function isLastDayOfMonth(date) {
+    let x = new Date(date)
+    x.setDate(x.getDate() + 30)
+    if (x.getMonth() == 0) {
+        return true
+    }
+    return false
+}
+
 
