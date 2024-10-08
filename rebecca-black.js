@@ -37,5 +37,3 @@ function isLastDayOfMonth(date) {
     return false
 }
 
-
-console.log(isLastDayOfMonth(new Date('2020-02-29')));
