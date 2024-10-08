@@ -26,5 +26,13 @@ function isLastDayOfMonth(date){
 
 function isLeapYear(date){
    
-    return ((date.getFullYear()% 4 == 0) && (date.getFullYear() % 100 != 0)) || (date.getFullYear() % 400 == 0);
+   if(((date.getFullYear()% 4 == 0) && (date.getFullYear() % 100 != 0)) || (date.getFullYear() % 400 == 0));{
+
+   }
+    return true
+    
+
+    return false
 }
+
+console.log(isLastDayOfMonth(new Date('2020-02-29')));
