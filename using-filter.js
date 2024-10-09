@@ -76,7 +76,7 @@ function filter5Vowels(arr) {
 function OneVowelsCounter(state) {
   let set = []
   for (let i = 0; i < state.length; i++) {
-    if (/[aeiou]/.test(state[i])) {
+    if (/[aeiou]/i.test(state[i])) {
       set.push(state[i])
 
     }
