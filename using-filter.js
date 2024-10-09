@@ -1,4 +1,4 @@
-obj = [
+/* obj = [
   { tag: 'AL', name: 'Alabama', capital: 'Montgomery', region: 'South' },
   { tag: 'AK', name: 'Alaska', capital: 'Juneau', region: 'West' },
   { tag: 'AZ', name: 'Arizona', capital: 'Phoenix', region: 'West' },
@@ -135,7 +135,7 @@ function filterShortStateName(arr) {
   return arr.filter(state => {
     return state.length < 7
   })
-}
+} */
 
 function filterStartVowel(arr) {
   return arr.filter(state => {
@@ -182,4 +182,4 @@ function multiFilter(arr) {
 }
 
 
-console.log(multiFilter(obj)); 
+/* console.log(multiFilter(obj));  */
