@@ -13,6 +13,7 @@ function citiesOnly(arr) {
 
 function upperCasingStates(arr) {
   let result = []
+  let cap
   let cities = arr.map((x) => x.charAt(0).toUpperCase() + x.slice(1))
   for (let i = 0; i < cities.length; i++) {
     for (let j = 0; j < cities[i].length; j++) {
