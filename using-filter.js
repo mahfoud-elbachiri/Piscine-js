@@ -1,4 +1,4 @@
-obj = [
+/* obj = [
   'Alabama',
   'Alaska',
   'Arizona',
@@ -50,7 +50,7 @@ obj = [
   'Wisconsin',
   'Wyoming',
 ]
- 
+  */
 function filterShortStateName(arr) {
   return arr.filter(state => {
     return state.length < 7
@@ -102,4 +102,4 @@ function multiFilter(arr) {
 }
 
 
-console.log(filter1DistinctVowel(obj));
+/* console.log(filter1DistinctVowel(obj)); */
