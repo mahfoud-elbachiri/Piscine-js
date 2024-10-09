@@ -130,12 +130,12 @@
   },
   { tag: 'WI', name: 'Wisconsin', capital: 'Madison', region: 'Midwest' },
   { tag: 'WY', name: 'Wyoming', capital: 'Cheyenne', region: 'West' },
-]
+]*/
 function filterShortStateName(arr) {
   return arr.filter(state => {
     return state.length < 7
   })
-} */
+} 
 
 function filterStartVowel(arr) {
   return arr.filter(state => {
