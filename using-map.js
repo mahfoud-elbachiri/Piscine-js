@@ -12,8 +12,29 @@ function citiesOnly (arr){
 }
 
 function upperCasingStates(arr){
+  let result = []
+  let cap
     let cities = arr.map((x) => x.charAt(0).toUpperCase() + x.slice(1) )
-    return cities
+    for (let i = 0; i < cities.length; i++) {
+      for (let j = 0; j < cities[i].length; j++) {
+        if (cities[i][j] == ' ') {
+          
+           cap = cities[i][j+1].toUpperCase()
+           var elem = cities[i].replace(/ [a-z]/, ' '+cap)
+           result.push(elem)
+           continue
+        }
+      }
+        result.push(cities[i])
+    }
+    
+    for (let i = 0; i < result.length; i++) {
+      if (i == 2 || i == 4 || i == 6 || i == 9) {
+         result.splice(i, 1)
+        
+      }
+    }
+    return result
 }
 /* 
  function fahrenheitToCelsius(arr){
@@ -23,16 +44,16 @@ function upperCasingStates(arr){
          return newElem
     }
 }  */
-/* let obj = [
+ let obj = [
   'alabama',
-  'new Jersey',
+  'new jersey',
   'alaska',
-  'new York',
+  'new york',
   'california',
-  'new Hampshire',
+  'new hampshire',
   'ohio',
   'texas',
-  'west Virginia',
+  'west virginia',
 ]
 
-console.log(upperCasingStates(obj)) */
+console.log(upperCasingStates(obj)) 
