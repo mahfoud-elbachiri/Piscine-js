@@ -130,7 +130,9 @@
   },
   { tag: 'WI', name: 'Wisconsin', capital: 'Madison', region: 'Midwest' },
   { tag: 'WY', name: 'Wyoming', capital: 'Cheyenne', region: 'West' },
-]*/
+]
+ */
+
 function filterShortStateName(arr) {
   return arr.filter(state => {
     return state.length < 7
@@ -177,9 +179,9 @@ function filter1DistinctVowel(arr) {
 
 function multiFilter(arr) {
   return arr.filter((obj) => {
-    return obj.capital.length > 7 && obj.tag.match(/[aeiou]/gi) !== null && obj.region !== "South" && obj.name.match(/([^aeiou]\w+)/gi) !== null
+    return obj.capital.length > 7 && obj.tag.match(/[aeiou]/gi) !== null && obj.region !== "South" && obj.name.match(/([^aeiou])/gi) === null
   })
 }
 
 
-/* console.log(multiFilter(obj));  */
+ /* console.log(multiFilter(obj));   */
