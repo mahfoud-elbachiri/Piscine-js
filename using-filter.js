@@ -1,4 +1,4 @@
-/* obj = [
+/*  obj = [
   { tag: 'AL', name: 'Alabama', capital: 'Montgomery', region: 'South' },
   { tag: 'AK', name: 'Alaska', capital: 'Juneau', region: 'West' },
   { tag: 'AZ', name: 'Arizona', capital: 'Phoenix', region: 'West' },
@@ -131,7 +131,7 @@
   { tag: 'WI', name: 'Wisconsin', capital: 'Madison', region: 'Midwest' },
   { tag: 'WY', name: 'Wyoming', capital: 'Cheyenne', region: 'West' },
 ]
- */
+  */
 
 function filterShortStateName(arr) {
   return arr.filter(state => {
@@ -179,9 +179,9 @@ function filter1DistinctVowel(arr) {
 
 function multiFilter(arr) {
   return arr.filter((obj) => {
-    return obj.capital.length > 7 && obj.tag.match(/[aeiou]/gi) !== null && obj.region !== "South" && obj.name.match(/([^aeiou])/gi) === null
+    return obj.capital.length > 7 && obj.tag.match(/[aeiou]/gi) !== null && obj.region !== "South" && !(/(^[aeiou])/gi).test(obj.name) 
   })
 }
 
 
- /* console.log(multiFilter(obj));   */
+/*   console.log(multiFilter(obj));    */
