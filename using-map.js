@@ -38,5 +38,10 @@ function trimTemp(arr) {
 
 
 
-
-
+const tempForecasts = (arr) => {
+  return arr.map(obj => {
+    obj.temperature = convert(parseInt(obj.temperature))
+    obj.state = upper(obj.state)
+    return `${obj.temperature}°Celsius in ${obj.city}, ${obj.state}`
+  })
+}
