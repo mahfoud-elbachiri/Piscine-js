@@ -101,5 +101,3 @@ function multiFilter(arr) {
 }
 
 
-
-console.log(filter1DistinctVowel(obj));
