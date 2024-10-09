@@ -1,4 +1,4 @@
-/* obj = [
+obj = [
   'Alabama',
   'Alaska',
   'Arizona',
@@ -49,7 +49,7 @@
   'West Virginia',
   'Wisconsin',
   'Wyoming',
-] */
+]
 
 function filterShortStateName(arr) {
   return arr.filter(state => {
@@ -76,7 +76,7 @@ function filter5Vowels(arr) {
 function OneVowelsCounter(state) {
   let set = []
   for (let i = 0; i < state.length; i++) {
-    if (/[aeiou]/i.test(state[i])) {
+    if (/[aeiou]/.test(state[i])) {
       set.push(state[i])
 
     }
@@ -101,3 +101,5 @@ function multiFilter(arr) {
 }
 
 
+
+console.log(filter1DistinctVowel(obj));
