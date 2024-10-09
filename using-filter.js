@@ -1,4 +1,4 @@
-obj = [
+/* obj = [
   'Alabama',
   'Alaska',
   'Arizona',
@@ -50,7 +50,7 @@ obj = [
   'Wisconsin',
   'Wyoming',
 ]
-
+ */
 function filterShortStateName(arr) {
   return arr.filter(state => {
     return state.length < 7
