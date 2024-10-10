@@ -23,7 +23,7 @@ function reduce(arr, func, accum ) {
     }
     accum = arr[0]
     for (let i = 1 ; i < arr.length ; i++) {
-        accum =  fold(arr[i], func, accum = arr[i])   
+        accum =  fold(arr[i], func, accum )   
     }
     return accum
 }
