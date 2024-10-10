@@ -21,9 +21,11 @@ function oneLongWord(arr) {
 
 function noLongWords(arr) {
     return arr.every(curr =>{
-        if (typeof curr !== 'string') {
+        if (typeof curr !== 'string' || curr.length < 6) {
             return true
         }
         return false    
     })
 }
+
+
