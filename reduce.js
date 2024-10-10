@@ -2,7 +2,7 @@
 function fold(arr, func, accum = 0) {
     
     for (let i = 0; i < arr.length; i++) {
-        accum =  func(arr[i], i, arr, accum)   
+        accum =  func(accum,  arr[i])   
     }
     return accum
 }
@@ -12,7 +12,7 @@ function fold(arr, func, accum = 0) {
 function foldRight(arr, func, accum = 0) {
     let res = 0
     for (let i = arr.length; i > 0; i--) {
-        accum =  func(arr[i], i, arr, accum)   
+        accum =  func( accum, arr[i])   
 
     }
     return accum
