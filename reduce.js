@@ -12,7 +12,8 @@ function fold(arr, func, accum = 0) {
 function foldRight(arr, func, accum = 0) {
     let res = 0
     for (let i = arr.length; i > 0; i--) {
-        res +=  func(arr[i], i, arr, accum )   
+        accum =  func(arr[i], i, arr, accum)   
+
     }
-    return res
+    return accum
 }
