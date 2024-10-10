@@ -9,7 +9,7 @@ function map(arr, func) {
 }
 
 
-function flatMap(arr, fnuc) {
+function flatMap(arr, func) {
     let res = []
     for (let i = 0; i < arr.length; i++) {
         if (Array.isArray(arr[i])) {
