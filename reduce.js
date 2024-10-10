@@ -17,11 +17,12 @@ function foldRight(arr, func, accum  ) {
     return accum
 }
 
-function reduce(arr, func, accum = arr[0]) {
+function reduce(arr, func, accum ) {
     if (arr.length < 1) {
         throw new ('Error')
     }
-    for (let i = 0; i < arr.length; i++) {
+    accum = arr[0]
+    for (let i = 1 ; i < arr.length ; i++) {
         accum =  fold(arr[i], func, accum = arr[i])   
     }
     return accum
