@@ -17,7 +17,7 @@ function foldRight(arr, func, accum  ) {
     return accum
 }
 
-function reduce(arr, func, accum = 0) {
+function reduce(arr, func, accum ) {
     if (arr.length < 2) {
         throw('Error')
     }
