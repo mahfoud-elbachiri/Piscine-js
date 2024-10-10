@@ -1,5 +1,5 @@
 
-function fold(arr, func, accum = 0) {
+function fold(arr, func, accum ) {
     
     for (let i = 0; i < arr.length; i++) {
         accum =  func(accum,  arr[i])   
@@ -9,9 +9,9 @@ function fold(arr, func, accum = 0) {
 
 
 
-function foldRight(arr, func, accum = arr.length ) {
-    for (let i = arr.length; i > 0; i--) {
-        accum =  func( accum, arr[i])   
+function foldRight(arr, func, accum  ) {
+    for (let i = arr.length-1; i >= 0; i--) {
+        accum =  func(accum, arr[i])   
 
     }
     return accum
