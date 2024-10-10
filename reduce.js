@@ -1,5 +1,3 @@
-let arr = [3, 10, 26, 0] 
-
 
 function fold(arr, func, accum) {
     let res = 0
