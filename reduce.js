@@ -31,7 +31,7 @@ function reduceRight(arr, func, accum = arr.length-1 ) {
     if (arr.length < 1) {
         throw new ('Error')
     }
-    for (let i = arr.length - 2 ; i > 0 ; i--) {
+    for (let i = arr.length - 1 ; i > 0 ; i--) {
         accum =  func(accum, arr[i])   
     }
     return accum
