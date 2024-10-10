@@ -30,7 +30,13 @@ function reject(arr, func) {
 
 
 function partition(arr, func) {
-    
+    let res = []
+    res.push( filter(arr, func))
+
+    res.push( reject(arr, func))
+
+
+    return res
 }
 
 
