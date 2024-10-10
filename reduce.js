@@ -27,10 +27,15 @@ function reduce(arr, func, accum = arr[0] ) {
     return accum
 }
 
-function reduceRight(arr, func, accum = arr.length-1 ) {
+function reduceRight(arr, func, accum = arr[arr.length-1] ) {
     if (arr.length < 1) {
         throw new ('Error')
     }
+
+    if (arr.length == 1){
+        return arr[0]
+    }
+
     for (let i = arr.length - 2 ; i >= 0 ; i--) {
         accum =  func(accum, arr[i])   
     }
