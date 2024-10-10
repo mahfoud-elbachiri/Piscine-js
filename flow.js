@@ -1,4 +1,8 @@
 function flow(arr) {
 
-    return arr[2](arr[1](arr[0]))
+    for (let i = 0; i < arr.length; i++) {
+        let x = arr[i]
+
+    }
+    return x
 }
