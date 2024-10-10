@@ -1,10 +1,10 @@
 
 function fold(arr, func, accum = 0) {
-    let res = 0
+    
     for (let i = 0; i < arr.length; i++) {
-        res +=  func(arr, accum )   
+        accum =  func(arr[i], i, arr, accum)   
     }
-    return res
+    return accum
 }
 
 
