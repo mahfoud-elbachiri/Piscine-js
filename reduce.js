@@ -2,7 +2,7 @@
 function fold(arr, func, accum = 0) {
     let res = 0
     for (let i = 0; i < arr.length; i++) {
-        res +=  func(arr[i], i, arr, accum )   
+        res +=  func(arr, accum )   
     }
     return res
 }
