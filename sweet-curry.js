@@ -15,7 +15,7 @@ function add3(num1) {
     
 }
 
-function syb4(num1) {
+function sub4(num1) {
     return function(num2){
         return function (num3) {
             return function (num4) {
