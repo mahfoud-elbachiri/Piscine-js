@@ -3,7 +3,8 @@ function hasCity(country, arr) {
        if( arr.includes(city)){
         return `${city} is a city from ${country}`  
        }
-            
-        
+       return `${city} is not a city from ${country}`  
+
+  
     }
 }
