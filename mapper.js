@@ -1,3 +1,5 @@
+
+
 function map(arr, func) {
     let res = []
     for (let i = 0; i < arr.length; i++) {
@@ -18,10 +20,12 @@ function flatMap(arr, func) {
                 res.push(func(arr[i][j]))
 
             }
-            continue
-        }
 
-        res.push(func(arr[i]))
+        } else {
+
+
+            res.push(func(arr[i]))
+        }
 
     }
 
