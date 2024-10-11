@@ -4,13 +4,15 @@ export const generateLetters = () => {
 
     for (let i = 0; i < 120; i++) {
         let x = document.createElement('div')
-        Object.assign(x.style, {
+       
+        /* Object.assign(x.style, {
             width: '200px',
             height: '200px',
             color: 'Black',
             backgroundColor: "Yellow",
 
-        })
+        }) */
+
         x.innerHTML = characters.charAt(Math.floor(Math.random() * 26))
         x.style.fontSize = `${size}px`
 
@@ -18,7 +20,8 @@ export const generateLetters = () => {
 
         if (i >= 40) {
             x.style.fontWeight = `400`
-        } else if (i >= 80) {
+        } 
+        if (i >= 80) {
             x.style.fontWeight = `600`
         }
 
