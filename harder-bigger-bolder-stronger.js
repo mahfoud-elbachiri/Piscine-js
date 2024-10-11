@@ -1,7 +1,7 @@
 export const generateLetters = () => {
     const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
-
     let size = 11
+
     for (let i = 1; i <= 120; i++) {
         let x = document.createElement('div')
         document.body.append(x)
@@ -16,9 +16,10 @@ export const generateLetters = () => {
         x.style.fontSize = `${size}px`
 
         x.style.fontWeight = `300`
-        if (i >= 40) {
+       
+        if (i >= 41) {
             x.style.fontWeight = `400`
-        } else if (i >= 80) {
+        } else if (i >= 81) {
             x.style.fontWeight = `600`
         }
 
