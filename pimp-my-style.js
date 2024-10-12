@@ -13,13 +13,15 @@ export const pimp = () => {
         console.log(styles[count]);
         count++
     } else {
-        if (count === 0) {
-            button.classList.toggle('unpimp')
+        if (count === 1) {
+            count--
             button.classList.remove(styles[count])
+           
+            button.classList.toggle('unpimp')
         } else {
 
-            button.classList.remove(styles[count])
             count--
+            button.classList.remove(styles[count])
         }
     }
     if (count === styles.length) {
