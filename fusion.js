@@ -39,9 +39,4 @@ function fusion(o1, o2) {
 
     return o2
 }
-/* console.log(fusion(
-    { arr: [], arr1: [1] },
-
-    { arr: [12, 3], arr1: [2, 3], arr2: ['2', '1'] }
-
-)); */
+console.log(fusion({ a: [1, 2] }, { a: 1 })); 
