@@ -22,13 +22,16 @@ function pick(obj, arr) {
 }
 
 
+
+
+
 function omit(obj, arr) {
     //let reverse = pick(obj, arr)
     let res = {}
 
     Object.keys(obj).forEach(key => {
         if (typeof arr == 'string') {
-            if (arr === key) {
+            if (arr !== key) {
                 res[key] = obj[key]
             }
         } else {
