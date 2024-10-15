@@ -8,7 +8,7 @@ function fusion(o1, o2) {
 
             if (key === k) {
 
-                if (Array.isArray(value)) {
+                if (Array.isArray(value) && Array.isArray(val) ) {
 
                     o2[key] = value.concat(val)
 
@@ -39,4 +39,4 @@ function fusion(o1, o2) {
 
     return o2
 }
-console.log(fusion({ a: [1, 2] }, { a: 1 })); 
+//console.log(fusion({ a: [1, 2] }, { a: 1 })); 
