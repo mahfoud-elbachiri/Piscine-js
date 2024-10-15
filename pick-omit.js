@@ -22,14 +22,6 @@ function pick(obj, arr) {
 }
 
 
-let tools = { drill: 'bosh', grinders: 'DeWalt', saws: ' Makita' }
-
-    console.log(omit(tools, ['grinders', 'saws']));
-
-
-
-
-
 function omit(obj, arr) {
     //let reverse = pick(obj, arr)
     let res = {}
@@ -42,10 +34,9 @@ function omit(obj, arr) {
         } else {
             
             if(!arr.includes(key)){
-                res.push(key)
+                res[key] = obj[key]
             }              
-            for (const kStr of arr) {
-            }
+           
         }
     });
     return res
