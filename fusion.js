@@ -1,6 +1,6 @@
 function fusion(o1, o2) {
 
-    
+
     for (let [key, value] of Object.entries(o1)) {
 
         for (let [k, val] of Object.entries(o2)) {
@@ -24,18 +24,24 @@ function fusion(o1, o2) {
                     o2[key] = val
                 }
 
-            } 
-            
+            }
+
         }
     }
-    
-    if(Object.keys(o1).length > Object.keys(o2).length){
+
+    if (Object.keys(o1).length > Object.keys(o2).length) {
         var last = Object.keys(o1)
-        last = last[last.length -1]
-        console.log(last);
+        last = last[last.length - 1]
+
+        o2[last] = o1[last]
     }
 
-    o2[last] = o1[last]
 
     return o2
 }
+/* console.log(fusion(
+    { arr: [], arr1: [1] },
+
+    { arr: [12, 3], arr1: [2, 3], arr2: ['2', '1'] }
+
+)); */
