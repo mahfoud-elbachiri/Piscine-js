@@ -22,7 +22,11 @@ function pick(obj, arr) {
 }
 
 
-function omit(obj, arr) {
+let tools = { drill: 'bosh', grinders: 'DeWalt', saws: ' Makita' }
+
+    console.log(omit(tools, ['grinders', 'saws']));
+
+    function omit(obj, arr) {
     let res = {}
 
     Object.keys(obj).forEach(key => {
