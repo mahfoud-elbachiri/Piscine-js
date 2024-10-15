@@ -1,10 +1,20 @@
+
 function pick(obj, arr) {
     let res = {}
 
     Object.keys(obj).forEach(key => {
-        for (const kStr of arr) {
-            if (kStr === key) {
+        if (typeof arr == 'string') {
+            if (arr === key) {
                 res[key] = obj[key]
+            }
+        } else {
+
+            for (const kStr of arr) {
+                console.log(kStr);
+
+                if (kStr === key) {
+                    res[key] = obj[key]
+                }
             }
         }
     });
