@@ -163,6 +163,6 @@ let total1= {
       fat: 61.872,
     },
   }
-console.log(cartTotal(groceriesCart1))
-console.log(cartTotal(groceriesCart2))  */
 
+  console.log(cartTotal(groceriesCart1))
+console.log(cartTotal(groceriesCart2))  */
