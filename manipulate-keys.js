@@ -27,8 +27,10 @@ function reduceKeys(groc, acc, cr ) {
     for (let [key, val] of Object.entries(groc)) {
         
      
-
-            x = acc(x, key)
+            if (x != '' || x == 0) {
+                
+                x = acc(x, key)
+            }
         
 
     }
@@ -44,5 +46,5 @@ function reduceKeys(groc, acc, cr ) {
   }
 
 /* console.log(reduceKeys(cart, (acc, cr) => (acc += (cr.length <= 4) & 1), 0)); 
-
  */
+ 
