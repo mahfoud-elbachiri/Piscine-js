@@ -16,6 +16,15 @@ function mapCurry(func) {
 
 }
 
+function reduceCurry(func) {
+    return (obj) =>{
+        return Object.fromEntries(
+            Object.entries(obj).reduce(func, cr )
+        )
+    }
+}
+
+
 /* console.log(defaultCurry({
     http: 403,
     connection: 'close',
