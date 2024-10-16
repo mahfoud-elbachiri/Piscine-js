@@ -14,7 +14,7 @@ function mapKeys(groc, v) {
 
     let res = {}
 
-    for (let [key, val] of Object.entries(res)) {
+    for (let [key, val] of Object.entries(groc)) {
 
         res[v(key)] = val
     }
