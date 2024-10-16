@@ -1,5 +1,6 @@
 function filterValues(groc, v) {
 
+    
     let res = {}
     for (const [key, val] of Object.entries(groc)) {
         if (v(val)) {
@@ -9,15 +10,13 @@ function filterValues(groc, v) {
     return res
 }
 
-function mapValues(groc, v, le) {
+function mapValues(groc, v,) {
 
-    let res = {}
-    for (let [key, val] of Object.entries(groc)) {
-        if (v(val)) {
+    let res = filterValues(groc, v)
 
-             
-            res[key] = le(val)
-        }
+    for (let [key, val] of Object.entries(res)) {
+
+        res[key] = v(val)
     }
     return res
 }
@@ -33,13 +32,3 @@ function reduceValues(groc, acc, cr) {
     return x
 }
 
-
-/* let groceriesCart = {
-    tomato: 200,
-    vinegar: 80,
-    oil: 50,
-    onion: 220,
-    garlic: 22,
-}
-
-console.log(mapValues(groceriesCart,(v) => v >= 200, (ele) => ele - 100));  */
