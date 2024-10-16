@@ -12,7 +12,7 @@ function filterKeys(groc, v) {
 
 function mapKeys(groc, v,) {
 
-   let res = {}
+    let res = {}
 
     for (let [key, val] of Object.entries(groc)) {
 
@@ -21,30 +21,38 @@ function mapKeys(groc, v,) {
     return res
 }
 
-function reduceKeys(groc, acc, cr ) {
+function reduceKeys(groc, acc, cr = null) {
 
     let x = cr
+    console.log(cr);
     for (let [key, val] of Object.entries(groc)) {
-        
-     
-            if (x != '' || x == 0) {
-                
+
+        if (typeof x == 'number') {
+
+            x = acc(x, key)
+        } else {
+            if (x !==null) {
+
                 x = acc(x, key)
+            }else{
+                x = ''
+                x +=  key
             }
-        
+
+        }
 
     }
     return x
 }
- let cart = {
+/* let cart = {
     vinegar: 80,
     sugar: 100,
     oil: 50,
     onion: 200,
     garlic: 22,
     paprika: 4,
-  }
+}
 
-/* console.log(reduceKeys(cart, (acc, cr) => (acc += (cr.length <= 4) & 1), 0)); 
+console.log(reduceKeys(cart, (acc, cr) => (acc += (cr.length <= 4) & 1), 0));
+console.log(reduceKeys(cart, (acc, cr) => acc.concat(', ', cr)));
  */
- 
