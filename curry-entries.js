@@ -7,8 +7,14 @@ function defaultCurry(o1) {
 }
 
 
-function mapCurry() {
-    
+function mapCurry(func) {
+    return (obj) =>{
+       return  Object.fromEntries(
+             Object.entries(obj).map(func)
+        )
+    }
+
+
 }
 
 /* console.log(defaultCurry({
