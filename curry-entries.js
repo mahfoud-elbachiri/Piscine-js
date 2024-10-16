@@ -21,8 +21,11 @@ function reduceCurry(func) {
 
         return Object.fromEntries(
             Object.entries(obj).reduce((acc, [k, v], ci) => {
-                return func(acc, v, k, ci)
-            }))
+                let res = func(acc, v, k, ci)
+                acc.push[k , res]
+                return acc
+            }, [])
+        )
 
     }
 }
