@@ -90,7 +90,7 @@ function totalCalories(obj) {
         }
     }
 
-    return x
+    return x.toFixed(1)
 }
 
 function cartTotal(obj) {
@@ -109,10 +109,9 @@ function cartTotal(obj) {
         }
     }
 
-    return x
+    return x.toFixed(1)
 }
 /* 
-
 const nutritionDB = {
 
     tomato: { calories: 18, protein: 0.9, carbs: 3.9, sugar: 2.6, fiber: 1.2, fat: 0.2 },
@@ -164,4 +163,4 @@ let total1= {
     },
   }
 console.log(cartTotal(groceriesCart1))
-console.log(cartTotal(groceriesCart2)) */
+console.log(cartTotal(groceriesCart2))  */
