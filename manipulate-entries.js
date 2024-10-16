@@ -80,38 +80,41 @@ function totalCalories(obj) {
         for (const [k, v] of Object.entries(nutritionDB)) {
             if (key === k) {
                 for (const [keeey, value] of Object.entries(v)) {
-
                     if (keeey == 'calories') {
                         x += (val / 100) * value
-                        
+
                     }
                 }
             }
         }
     }
-
     return parseFloat(x.toFixed(1))
 }
 
 
+
+
 function cartTotal(obj) {
-    var x = 0
-    for (const [key, val] of Object.entries(obj)) {
-        for (const [k, v] of Object.entries(nutritionDB)) {
-            if (key === k) {
-                for (const [keeey, value] of Object.entries(v)) {
+    return Object.fromEntries(
 
-                    
-                        x += (val / 100) * value
-                        
-                    
-                }
-            }
-        }
-    }
+        Object.entries(obj).map(([k, v]) => {
 
-    return  parseFloat(x.toFixed(1))
+            const nutrition = nutritionDB[k];
+            return [
+                k,
+                Object.fromEntries(
+                    Object.keys(nutrition).map(key => {
+
+                        const totalValue = ((nutrition[key] / 100) * v).toFixed(3);
+
+                        return [key, +totalValue]; 
+                    })
+                )
+            ];
+        })
+    );
 }
+
 /*
 const nutritionDB = {
 
@@ -127,44 +130,47 @@ const nutritionDB = {
 }
 
 
-let groceriesCart1 = { oil: 500, onion: 230, garlic: 220, paprika: 480 }
+// let groceriesCart1 = { oil: 500, onion: 230, garlic: 220, paprika: 480 }
 let groceriesCart2 = { tomato: 700, vinegar: 120, orange: 450 }
-let total1= {
+let total1 = {
     oil: {
-      calories: 240,
-      protein: 0,
-      carbs: 0,
-      sugar: 615,
-      fiber: 0,
-      fat: 755,
+        calories: 240,
+        protein: 0,
+        carbs: 0,
+        sugar: 615,
+        fiber: 0,
+        fat: 755,
     },
     onion: {
-      calories: 0,
-      protein: 2.3,
-      carbs: 20.7,
-      sugar: 0,
-      fiber: 0,
-      fat: 0,
+        calories: 0,
+        protein: 2.3,
+        carbs: 20.7,
+        sugar: 0,
+        fiber: 0,
+        fat: 0,
     },
     garlic: {
-      calories: 327.8,
-      protein: 14.08,
-      carbs: 72.6,
-      sugar: 2.2,
-      fiber: 4.62,
-      fat: 1.1,
+        calories: 327.8,
+        protein: 14.08,
+        carbs: 72.6,
+        sugar: 2.2,
+        fiber: 4.62,
+        fat: 1.1,
     },
     paprika: {
-      calories: 1353.6,
-      protein: 67.872,
-      carbs: 259.152,
-      sugar: 4.8,
-      fiber: 0,
-      fat: 61.872,
+        calories: 1353.6,
+        protein: 67.872,
+        carbs: 259.152,
+        sugar: 4.8,
+        fiber: 0,
+        fat: 61.872,
     },
-  }
+}
 
-  console.log(cartTotal(groceriesCart1))
-console.log(cartTotal(groceriesCart2))  */
+//console.log(cartTotal(groceriesCart1))
+console.log(cartTotal(groceriesCart2))
 
+
+
+*/
 
