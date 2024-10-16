@@ -8,24 +8,31 @@ function defaultCurry(o1) {
 
 
 function mapCurry(func) {
-    return (obj) =>{
-       return  Object.fromEntries(
-             Object.entries(obj).map(func)
+    return (obj) => {
+        return Object.fromEntries(
+            Object.entries(obj).map(func)
         )
     }
 
 }
 
 function reduceCurry(func) {
-    return (obj) =>{
-        return Object.fromEntries(
-            Object.entries(obj).reduce((acc , [k, v], ci )  => {
-                func(acc, v, ci)
-            })
-        )
+    return (obj) => {
+
+        return Object.entries(obj).reduce((acc, [k, v], ci) => {
+            func(acc, v, k, ci)
+        })
+
     }
 }
 
+
+function filterCurry(func) {
+    return (obj) => {
+        return Object.entries(obj).filter(([k, v]) =>
+        func(v))
+    }
+}
 
 /* console.log(defaultCurry({
     http: 403,
