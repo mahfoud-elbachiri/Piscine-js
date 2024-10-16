@@ -53,6 +53,7 @@ function reduceEntries(groc, acc, cr = null) {
     return res
 } */
 
-let groceriesCart1 = { oil: '500', onion: '230', garlic: '220', paprika: '480' }
+/* let groceriesCart1 = { oil: '500', onion: '230', garlic: '220', paprika: '480' }
 
 console.log(reduceEntries(groceriesCart1, (acc, [k, v]) => acc + k + v, ''));
+ */
