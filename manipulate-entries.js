@@ -129,7 +129,6 @@ const nutritionDB = {
 
 }
 
-
 // let groceriesCart1 = { oil: 500, onion: 230, garlic: 220, paprika: 480 }
 let groceriesCart2 = { tomato: 700, vinegar: 120, orange: 450 }
 let total1 = {
