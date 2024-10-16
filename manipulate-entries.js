@@ -84,4 +84,4 @@ console.log(mapEntries(groceriesCart1, ([k, v]) => [
    '❌onion': -20,
    '❌garlic': -30,
    '✔️paprika': 230,
- }); */ */
+ }); */ 
