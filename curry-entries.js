@@ -19,9 +19,10 @@ function mapCurry(func) {
 function reduceCurry(func) {
     return (obj) => {
 
-        return Object.entries(obj).reduce((acc, [k, v], ci) => {
+        return Object.fromEntries(
+            Object.entries(obj).reduce((acc, [k, v], ci) => {
             func(acc, v, k, ci)
-        })
+        }))
 
     }
 }
