@@ -14,7 +14,6 @@ function mapCurry(func) {
         )
     }
 
-
 }
 
 /* console.log(defaultCurry({
