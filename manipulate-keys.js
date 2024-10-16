@@ -21,14 +21,23 @@ function mapKeys(groc, v,) {
     return res
 }
 
-function reduceKeys(groc, acc, cr = 0) {
+function reduceKeys(groc, acc, cr = '') {
 
     let x = cr
     for (let [key, val] of Object.entries(groc)) {
 
-        x = acc(x, key,)
+        x = acc(x, key)
 
     }
     return x
 }
+/* let cart = {
+    vinegar: 80,
+    sugar: 100,
+    oil: 50,
+    onion: 200,
+    garlic: 22,
+    paprika: 4,
+  }
 
+console.log(reduceKeys(cart, (acc, cr) => `${acc}${cr}:`, ':')); */
