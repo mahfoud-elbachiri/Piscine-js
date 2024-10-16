@@ -29,8 +29,10 @@ function reduceCurry(func) {
 
 function filterCurry(func) {
     return (obj) => {
-        return Object.entries(obj).filter(([k, v]) =>
-        func(v))
+        return Object.entries(obj).filter(([k, v]) => {
+
+            func(v)
+        })
     }
 }
 
