@@ -19,7 +19,7 @@ function mapEntries(groc, v) {
 
     for (let [key, val] of Object.entries(res)) {
 
-        res[key] = v([key, val]);
+        res[v[key]] = v([val]);
     }
     return res
 }
@@ -39,7 +39,14 @@ function reduceEntries(groc, acc, cr = null) {
     return x
 }
 
+function totalCalories(obj) {
+    let x = 0
+    for (const [key, value] of Object.entries(obj)) {
+        x += value
+    }
 
+    return x
+}
 
 /* function mapEntries(groc, v) {
 
@@ -53,7 +60,9 @@ function reduceEntries(groc, acc, cr = null) {
     return res
 } */
 
-/* let groceriesCart1 = { oil: '500', onion: '230', garlic: '220', paprika: '480' }
+ let groceriesCart1 = { oil: '500', onion: '230', garlic: '220', paprika: '480' }
 
-console.log(reduceEntries(groceriesCart1, (acc, [k, v]) => acc + k + v, ''));
- */
+console.log(mapEntries(ctx.groceriesCart1, ([k, v]) => [
+    v > 250 ? `✔️${k}` : `❌${k}`,
+    v - 250,
+  ]));
