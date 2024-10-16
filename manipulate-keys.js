@@ -36,7 +36,7 @@ function reduceKeys(groc, acc, cr = '') {
     }
     return x
 }
-/*  let cart = {
+ let cart = {
     vinegar: 80,
     sugar: 100,
     oil: 50,
@@ -45,4 +45,5 @@ function reduceKeys(groc, acc, cr = '') {
     paprika: 4,
   }
 
-console.log(reduceKeys(cart, (acc, cr) => acc.concat(', ', cr)));  */
+console.log(reduceKeys(cart, (acc, cr) => (acc += (cr.length <= 4) & 1), 0)); 
+
