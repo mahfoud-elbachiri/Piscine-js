@@ -164,4 +164,5 @@ let total1= {
     },
   }
 console.log(cartTotal(groceriesCart1))
-console.log(cartTotal(groceriesCart2))   */
+console.log(cartTotal(groceriesCart2))  */
+
