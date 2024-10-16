@@ -21,12 +21,12 @@ function mapValues(groc, v,) {
     return res
 }
 
-function reduceValues(groc, acc, cr) {
+function reduceValues(groc, acc, cr = 0) {
 
-    let x = 0
+    let x = cr
     for (let [key, val] of Object.entries(groc)) {
-
-        x = acc(x, val)
+        
+        x = acc(x, val, )
 
     }
     return x
