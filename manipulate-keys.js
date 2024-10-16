@@ -1,7 +1,6 @@
 
 function filterKeys(groc, v) {
 
-
     let res = {}
     for (const [key, val] of Object.entries(groc)) {
         if (v(key)) {
@@ -11,9 +10,9 @@ function filterKeys(groc, v) {
     return res
 }
 
-function mapKeys(groc, v) {
+function mapKeys(groc, v,) {
 
-    let res = filterKeys(groc)
+    let res = filterKeys(groc, v)
 
     for (let [key, val] of Object.entries(res)) {
 
@@ -27,7 +26,7 @@ function reduceKeys(groc, acc, cr = 0) {
     let x = cr
     for (let [key, val] of Object.entries(groc)) {
 
-        x = acc(x, key)
+        x = acc(x, key,)
 
     }
     return x
