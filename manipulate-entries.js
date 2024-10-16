@@ -1,5 +1,5 @@
 
-function filterKeys(groc, v) {
+function filterEntries(groc, v) {
 
     let res = {}
     for (const [key, val] of Object.entries(groc)) {
@@ -13,7 +13,7 @@ function filterKeys(groc, v) {
     return res
 }
 
-function mapKeys(groc, v,) {
+function mapEntries(groc, v,) {
 
     let res = filterValues(groc, v)
 
@@ -25,7 +25,7 @@ function mapKeys(groc, v,) {
     return res
 }
 
-function reduceKeys(groc, acc, cr = null) {
+function reduceEntries(groc, acc, cr = null) {
 
     let x = cr
     console.log(cr);
