@@ -111,7 +111,7 @@ function cartTotal(obj) {
 
     return x
 }
-
+/* 
 
 const nutritionDB = {
 
@@ -163,5 +163,5 @@ let total1= {
       fat: 61.872,
     },
   }
-console.log(cartTotal(groceriesCart1)/*  { vinegar: 120, tomato: 700 } */)
-console.log(cartTotal(groceriesCart2)/*  { vinegar: 120, tomato: 700 } */)
+console.log(cartTotal(groceriesCart1))
+console.log(cartTotal(groceriesCart2)) */
