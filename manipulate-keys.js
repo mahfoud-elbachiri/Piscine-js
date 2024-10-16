@@ -26,12 +26,17 @@ function reduceKeys(groc, acc, cr = '') {
     let x = cr
     for (let [key, val] of Object.entries(groc)) {
 
-        x = acc(x, key)
+        if(x != ""){
+
+            x = acc(x, key)
+        }else{
+            x += key
+        }
 
     }
     return x
 }
-/* let cart = {
+/*  let cart = {
     vinegar: 80,
     sugar: 100,
     oil: 50,
@@ -40,4 +45,4 @@ function reduceKeys(groc, acc, cr = '') {
     paprika: 4,
   }
 
-console.log(reduceKeys(cart, (acc, cr) => `${acc}${cr}:`, ':')); */
+console.log(reduceKeys(cart, (acc, cr) => acc.concat(', ', cr)));  */
