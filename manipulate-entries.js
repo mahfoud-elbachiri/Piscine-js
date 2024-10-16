@@ -112,7 +112,7 @@ function cartTotal(obj) {
 
     return  parseFloat(x.toFixed(1))
 }
-
+/*
 const nutritionDB = {
 
     tomato: { calories: 18, protein: 0.9, carbs: 3.9, sugar: 2.6, fiber: 1.2, fat: 0.2 },
@@ -126,7 +126,7 @@ const nutritionDB = {
 
 }
 
-/* 
+
 let groceriesCart1 = { oil: 500, onion: 230, garlic: 220, paprika: 480 }
 let groceriesCart2 = { tomato: 700, vinegar: 120, orange: 450 }
 let total1= {
