@@ -17,12 +17,13 @@ function mapCurry(func) {
 
 function reduceCurry(func) {
     return (obj, i) => {
-        return Object.keys(obj).reduce((acc, cur) => {
-            func(acc, [cur, obj[cur]], i);
+        return Object.keys(obj).reduce((acc, cur) => {(
+            func(acc, [cur, obj[cur]]), i);
 
         }, i);
     };
 }
+
 
 function filterCurry(func) {
     return (obj) => {
@@ -32,3 +33,5 @@ function filterCurry(func) {
         })
     }
 }
+
+
