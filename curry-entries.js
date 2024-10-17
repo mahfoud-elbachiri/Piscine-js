@@ -34,11 +34,10 @@ function filterCurry(func) {
 }
 
 
-
-
-
-
-
+function filterForce(obj) {
+    return filterCurry(([key, val]) =>
+        val.isForceUser && val.shootingScore >= 80)(obj);
+}
 
 function reduceScore(obj, start = 0) {
 
