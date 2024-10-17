@@ -10,7 +10,7 @@ function replica(...obj) {
             
                 target[key] = new RegExp(value)
             
-            } else if (isObj(val)) {
+            } else if (isObj(value)) {
                 
                 target[key] = isObj(target[key]) ? target[key] : {}
                
@@ -28,9 +28,3 @@ function replica(...obj) {
     }, {})
 }
 
-const target = { a: 1, b: { x: 10 } };
-const source1 = { b: { y: 20 }, c: 3 };
-const source2 = { d: 4, b: { z: 30 } };
-
-const result = replica(target, source1, source2);
-console.log(result);
