@@ -17,21 +17,22 @@ function mapCurry(func) {
 
 function reduceCurry(func) {
     return (obj, i) => {
-        return Object.keys(obj).reduce((acc, cur) => {(
-            func(acc, [cur, obj[cur]]), i);
-
-        }, i);
+        return Object.keys(obj).reduce((acc, cur) => 
+            
+                func(acc, [cur, obj[cur]]), i);
     };
 }
 
 
+
+
 function filterCurry(func) {
     return (obj) => {
-        return Object.entries(obj).filter(([k, v]) => {
-
-            func([k, v])
-        })
+        return Object.fromEntries(Object.entries(obj).filter(([key, val]) =>
+            func([key, val])));
     }
 }
+
+
 
 
