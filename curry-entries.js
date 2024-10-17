@@ -13,7 +13,6 @@ function mapCurry(func) {
             Object.entries(obj).map(func)
         )
     }
-
 }
 
 function reduceCurry(func) {
