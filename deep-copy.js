@@ -9,7 +9,6 @@ function deepCopy(obj){
         return obj.map((val) => deepCopy(val))
     }
    
-
     for (const key in obj) {
 
         if (obj.hasOwnProperty(key)) {
