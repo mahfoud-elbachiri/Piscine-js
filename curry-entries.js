@@ -17,9 +17,9 @@ function mapCurry(func) {
 
 function reduceCurry(func) {
     return (obj, i) => {
-        return Object.keys(obj).reduce((acc, cur) => 
-            
-                func(acc, [cur, obj[cur]]), i);
+        return Object.keys(obj).reduce((acc, cur) =>
+
+            func(acc, [cur, obj[cur]]), i);
     };
 }
 
@@ -34,5 +34,26 @@ function filterCurry(func) {
 }
 
 
+function reduceScore(obj, start = 0) {
+
+    let forceUsers = Object.entries(obj).filter(([_, val]) => val.isForceUser);
+
+    return forceUsers.reduce((total, [_, val]) => {
+
+        return total + (val.pilotingScore || 0) + (val.shootingScore || 0);
+    }, );
+}
 
 
+function mapAverage(obj) {
+    return Object.fromEntries(
+
+        Object.entries(obj).map(([key, val]) => [
+            key,
+            {
+                ...val,
+                averageScore: (val.pilotingScore + val.shootingScore) 
+            }
+        ])
+    );
+};
