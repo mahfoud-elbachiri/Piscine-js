@@ -10,11 +10,11 @@ function throttle(fn, delay) {
         if (check) {
             //console.log(check, '2');
             
-            check = false
+            //check = false
             fn(...arg)
              setTimeout( () => {
                // console.log(check, '3');
-                check = true
+               check = true
             },delay)
         }
         
