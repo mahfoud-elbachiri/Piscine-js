@@ -18,7 +18,7 @@ function opDebounce(func, wait, leading = false) {
     }, wait))
 }
 
-/* 
+
  let arr = []
  let x = 0
 function t() {
@@ -30,5 +30,4 @@ function t() {
 console.log(x);
 
 opDebounce(t, 1000, false)
-
- */
+ 
