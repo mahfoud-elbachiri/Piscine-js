@@ -27,30 +27,33 @@ function opDebounce(func, wait, option = { leading: false }) {
             func(...args)
         }
 
-
         clearTimeout(x)
 
         x = setTimeout(() => {
 
-            func(...args)
+             func(...args)
 
         }, wait)
     }
 
-
 }
+
 /* 
+let arr = ['1', '2', '3', '4', '5']
 
-let arr = []
-let x = []
+let res = []
+
 function t() {
-
-    arr.push('1')
-    console.log(arr);
+    for (let i = 0; i < arr.length; i++) {
+        res.push(arr[i])
+        
+    }
+   
+    console.log(res);
 
 
 }
 
 
-opDebounce(t, 1000)
- */
+opDebounce(t, 1000, false)
+  */
