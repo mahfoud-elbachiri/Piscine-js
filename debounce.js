@@ -33,7 +33,6 @@ function opDebounce(func, wait, option = {}) {
     }, wait))
 }
 
-
 /* 
  let arr = []
 let x = []
