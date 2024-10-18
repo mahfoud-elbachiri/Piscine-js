@@ -1,11 +1,13 @@
 function debounce(func, wait) {
     let x
+    return (...args) => {
 
-    clearTimeout(x)
+        clearTimeout(x)
 
-    x = setTimeout(() => {
-        func()
-    }, wait)
+        x = setTimeout(() => {
+            func(...args)
+        }, wait)
+    }
 }
 
 
@@ -20,8 +22,8 @@ function opDebounce(func, wait, leading = false) {
 }
 
 
-
-/* let arr = []
+/* 
+ let arr = []
 let x = []
 function t() {
 
@@ -33,4 +35,4 @@ function t() {
 
 
 debounce(t, 1000)
- */
+  */
