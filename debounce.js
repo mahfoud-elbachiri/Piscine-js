@@ -15,16 +15,18 @@ function debounce(func, wait) {
 
 
 
-function opDebounce(func, wait, option = {}) {
+function opDebounce(func, wait, option = { leading: false }) {
 
-    if (option.leading) {
-        func()
-    } else {
 
-        let x
 
-        return (...args) => {
+    return (...args) => {
 
+        if (option.leading) {
+
+            func(...args)
+        } else {
+
+            let x
             clearTimeout(x)
 
             x = setTimeout(() => {
@@ -36,9 +38,9 @@ function opDebounce(func, wait, option = {}) {
 
     }
 }
-
 /* 
- let arr = []
+
+let arr = []
 let x = []
 function t() {
 
@@ -49,5 +51,5 @@ function t() {
 }
 
 
-debounce(t, 1000)
-  */
+opDebounce(t, 1000)
+ */
