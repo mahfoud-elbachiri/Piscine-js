@@ -8,7 +8,6 @@ function debounce(func, wait) {
 }
 
 
-
 function opDebounce(func, wait, leading = false) {
     if (leading) {
         func()
