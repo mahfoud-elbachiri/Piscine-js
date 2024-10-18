@@ -22,7 +22,7 @@ function opDebounce(func, wait, option = { leading: false }) {
 
     return (...args) => {
 
-        if (option.leading) {
+        if (option.leading && !x) {
 
             func(...args)
         }
