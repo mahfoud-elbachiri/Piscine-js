@@ -1,33 +1,36 @@
 function debounce(func, wait) {
-    let x = setTimeout(() => {
-        func()
-        clearTimeout(x)
-    }, wait)
-   
+    let x
 
+    clearTimeout(x)
+
+    x = setTimeout(() => {
+        func()
+    }, wait)
 }
+
 
 
 function opDebounce(func, wait, leading = false) {
     if (leading) {
         func()
     } else (setTimeout(() => {
-        func()
         clearTimeout(x)
+        func()
     }, wait))
 }
 
 
 
-/*  let arr = []
- let x = 0
+/* let arr = []
+let x = []
 function t() {
 
-    x = arr.push('1')
-    console.log('2');
-    
-}
-console.log(x);
+    arr.push('1')
+    console.log(arr);
 
-opDebounce(t, 1000, false)
-  */
+
+}
+
+
+debounce(t, 1000)
+ */
