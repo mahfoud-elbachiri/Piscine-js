@@ -1,19 +1,22 @@
 function debounce(func, wait) {
     let x
+
     return (...args) => {
 
         clearTimeout(x)
 
         x = setTimeout(() => {
+
             func(...args)
+
         }, wait)
     }
 }
 
 
 
-function opDebounce(func, wait, leading = false) {
-    if (leading) {
+function opDebounce(func, wait, option = {}) {
+    if (option.leading) {
         func()
     } else (setTimeout(() => {
         clearTimeout(x)
