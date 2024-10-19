@@ -11,5 +11,6 @@ function interpolation(obj = { step: 0, start: 0, end: 0, callback: fn(), durati
    
 }
 
-
+/* 
 interpolation()
+ */
