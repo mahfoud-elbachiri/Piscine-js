@@ -65,15 +65,14 @@ function opThrottle(fn, delay, option = { leading: true, trailing: true }) {
                 }, delay)
             }
         } else {
-           
-            if (iWait) {
+
+            if (!iWait) {
 
                 fn(...arg)
 
-                iWait = false
+                iWait = true
                 setTimeout(() => {
-
-                    iWait = true
+                    iWait = false
                 }, delay)
             }
         }
