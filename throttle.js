@@ -36,16 +36,15 @@ function opThrottle(fn, delay, option = { leading: true, trailing: true }) {
         if (!option.trailing && !option.leading) {
             return
 
-
         } else if (option.leading && option.trailing) {
 
             if (iWait) {
 
                 lastArg = arg
                 setTimeout(() => {
-                    if (lastArg) {
+                    
                         fn(...lastArg)
-                    }
+                    
                     iWait = false
                 }, delay)
             } else {
