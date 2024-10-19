@@ -25,7 +25,7 @@ function throttle(fn, delay) {
 
 
 
-function opThrottle(fn, delay, option = { leading: true, trailing: true }) {
+function opThrottle(fn, delay, option = { leading: false, trailing: false }) {
 
     let iWait = false
     let lastArg
@@ -34,8 +34,8 @@ function opThrottle(fn, delay, option = { leading: true, trailing: true }) {
 
         //console.log(check, '1');
         if (!option.trailing && !option.leading) {
-            throttle(fn, delay)
-            
+            return
+
 
         } else if (option.leading && option.trailing) {
 
@@ -43,9 +43,11 @@ function opThrottle(fn, delay, option = { leading: true, trailing: true }) {
 
                 lastArg = arg
                 setTimeout(() => {
-                    
+                    if (lastArg) {
+
                         fn(...lastArg)
-                    
+                    }
+
                     iWait = false
                 }, delay)
             } else {
