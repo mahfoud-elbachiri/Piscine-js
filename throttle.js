@@ -34,7 +34,8 @@ function opThrottle(fn, delay, option = { leading: true, trailing: true }) {
 
         //console.log(check, '1');
         if (!option.trailing && !option.leading) {
-            return
+            throttle(fn, delay)
+            
 
         } else if (option.leading && option.trailing) {
 
