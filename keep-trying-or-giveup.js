@@ -36,7 +36,6 @@ function timeout(delay, callback) {
             },delay)
         })
 
-
         let x = Promise.resolve(callback(...arg))
 
 
