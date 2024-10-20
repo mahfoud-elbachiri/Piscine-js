@@ -28,7 +28,6 @@ function interpolation(obj = { step, start, end, callback, duration }) {
 
 }
 
-
 /* interpolation() */
 /* 
 invocation = duration / step
