@@ -12,7 +12,7 @@ if (  content.includes(' ')) {
     var arr = content.split(' ')
 
     for (var val of arr) {
-        let mid = Math.ceil(val.length / 2)
+        let mid = Math.floor(val.length / 2)
 
         let a = val.slice(0, mid)
         let b = val.slice(mid)
