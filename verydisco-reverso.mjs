@@ -4,11 +4,11 @@ import { readFile } from 'node:fs/promises'
 let file = argv[2]
 try {
 
-    let content = readFile(file, { encoding: 'utf8' })
+    let  content = await readFile(file, { encoding: 'utf8' })
     let hold = ''
 let res = []
 
-if (await  content.includes(' ')) {
+if (  content.includes(' ')) {
     var arr = content.split(' ')
 
     for (var val of arr) {
@@ -29,7 +29,7 @@ if (await  content.includes(' ')) {
 
     let a = ''
     let b = ''
-    let mid = Math.round(x.length / 2)
+    let mid = Math.round(content.length / 2)
     for (let i = 0; i < mid; i++) {
         a += content[i]
     }
@@ -41,10 +41,6 @@ if (await  content.includes(' ')) {
     
 
 }
-
-
-    console.log(await content);
-
 } catch (error) {
     console.error(error);
 }
