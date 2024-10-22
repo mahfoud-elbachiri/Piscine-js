@@ -8,7 +8,7 @@ if (x.includes(' ')) {
     var arr = x.split(' ')
 
     for (var val of arr) {
-        let mid = Math.ciel(val.length / 2)
+        let mid = Math.ceil(val.length / 2)
 
         let a = val.slice(0, mid)
         let b = val.slice(mid)
