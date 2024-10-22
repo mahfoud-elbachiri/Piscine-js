@@ -29,7 +29,7 @@ if (  content.includes(' ')) {
 
     let a = ''
     let b = ''
-    let mid = Math.round(content.length / 2)
+    let mid = Math.floor(content.length / 2)
     for (let i = 0; i < mid; i++) {
         a += content[i]
     }
