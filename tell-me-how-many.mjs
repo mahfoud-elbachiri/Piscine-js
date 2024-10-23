@@ -12,7 +12,7 @@ if (argv.length > 2) {
 let a = path.split('/')
 let p = ''
 
-for (let i = 0; i < a.length-1; i++) {
+for (let i = 0; i < a.length; i++) {
     p+= a[i] + '/'
 }
 
