@@ -3,7 +3,6 @@ import { readdir } from 'node:fs/promises'
 
 let path = argv[2]
 
-console.log(path);
 let res = []
 let files = await readdir(path)
 for (let f of files) {
