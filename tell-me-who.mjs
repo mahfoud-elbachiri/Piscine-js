@@ -13,7 +13,6 @@ for (let f of files) {
     res.push(hold)
     }
 res .sort()
-for (const name of res) {
-    
-    console.log(name);
-}
+res.forEach((e,i)=>{
+    console.log(`${i+1}. ${e}`)
+})
